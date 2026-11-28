@@ -1487,6 +1487,53 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
   .adv-num { right: 12px; }
 }
 
+/* ---------- 23. Bottom navbar (mobile) --------------------------------------------------- */
+.bottom-nav {
+  position: fixed;
+  left: 12px; right: 12px;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 90;
+  display: none;
+}
+.bottom-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px 6px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background: rgba(7, 31, 28, 0.86);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(198, 166, 106, 0.22);
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(7, 31, 28, 0.35);
+}
+.bottom-nav a {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 6px 2px;
+  min-height: 52px;
+  border-radius: 16px;
+  color: rgba(255, 255, 255, 0.66);
+  text-decoration: none;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: color var(--dur-fast) var(--ease-out), background var(--dur-fast) var(--ease-out);
+}
+.bottom-nav a svg { width: 22px; height: 22px; flex: none; }
+.bottom-nav a.is-active {
+  color: var(--champagne-300);
+  background: rgba(198, 166, 106, 0.14);
+}
+
+@media (max-width: 640px) {
+  .bottom-nav { display: block; }
+  body { padding-bottom: 84px; } /* ruang untuk bottom navbar */
+}
+
 /* ---------- 22. Reduced motion ---------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

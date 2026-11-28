@@ -73,7 +73,7 @@
           a.classList.toggle("is-active", a.getAttribute("href") === "#" + entry.target.id);
         });
       });
-    }, { rootMargin: "-45% 0px -50% 0px" });
+    }, { rootMargin: "-35% 0px -50% 0px" });
     sections.forEach(function (s) { spy.observe(s); });
   }
 
