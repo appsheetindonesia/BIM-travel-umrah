@@ -17,6 +17,8 @@
   --champagne-400: #D4BA85;
   --champagne-300: #E2CFa3;
   --champagne-100: #F2E8D2;
+  /* Champagne gelap: kontras teks di latar terang (WCAG AA ≥4.5:1) */
+  --champagne-ink: #8B6A2F;
   --ivory: #FAF8F3;
   --ivory-deep: #F4F1E8;
   --surface: #FFFFFF;
@@ -342,7 +344,7 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--champagne-500);
+  color: var(--champagne-ink);
   margin-top: 4px;
 }
 
@@ -722,7 +724,7 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
   font-family: "Fraunces", Georgia, serif;
   font-size: 1.05rem;
   font-weight: 600;
-  color: var(--champagne-500);
+  color: var(--champagne-ink);
   padding: 6px 12px;
   border: 1px solid rgba(198, 166, 106, 0.4);
   border-radius: 999px;
