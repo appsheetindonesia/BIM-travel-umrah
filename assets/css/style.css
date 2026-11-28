@@ -434,8 +434,11 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
 .nav-mobile.is-open li:nth-child(7) { transition-delay: 360ms; }
 .nav-mobile.is-open li:nth-child(8) { transition-delay: 410ms; }
 .nav-mobile > ul a {
-  display: block;
-  padding: 12px 4px;
+  /* Tap-target ≥44px tinggi (WCAG 2.5.5 / Apple HIG) */
+  display: flex;
+  align-items: center;
+  padding: 14px 4px;
+  min-height: 44px;
   font-family: "Fraunces", Georgia, serif;
   font-size: clamp(1.2rem, 5vw, 1.6rem);
   font-weight: 500;
@@ -551,7 +554,13 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
   color: #fff;
   white-space: nowrap;
 }
-.hero h1 .accent { color: var(--champagne-400); font-style: italic; font-weight: 480; }
+.hero h1 .accent {
+  color: var(--champagne-400);
+  font-style: italic;
+  font-weight: 480;
+  /* Pastikan accent tetap terbaca di titik foto yang lebih terang */
+  text-shadow: 0 1px 3px rgba(7, 31, 28, 0.55), 0 0 18px rgba(7, 31, 28, 0.35);
+}
 .hero-tagline {
   display: flex;
   align-items: center;
